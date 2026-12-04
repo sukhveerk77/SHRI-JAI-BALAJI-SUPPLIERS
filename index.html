@@ -1,0 +1,3206 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>श्री जय बालाजी सप्लायर्स — कबरई, महोबा (उ.प्र.)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       स्व-संपूर्ण मुख्य स्टाइलशीट — हल्का व आकर्षक कस्टम थीम (कबरई, महोबा)
+       ===================================================================== */
+    :root {
+      --bg-page: #faf7f2;
+      --bg-surface: #ffffff;
+      --bg-muted: #f3ede2;
+      --navy-dark: #1e293b;
+      --navy-mid: #334155;
+      --amber-main: #d97706;
+      --amber-bright: #f59e0b;
+      --amber-dark: #b45309;
+      --amber-light: #fef3c7;
+      --crimson-main: #dc2626;
+      --emerald-main: #16a34a;
+      --emerald-hover: #15803d;
+      --blue-call: #2563eb;
+      --blue-call-hover: #1d4ed8;
+      --text-main: #1e293b;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border-light: #e7e1d6;
+      --border-warm: #dfd5c3;
+      --shadow-sm: 0 3px 10px rgba(30, 41, 59, 0.06);
+      --shadow-md: 0 10px 24px rgba(30, 41, 59, 0.09);
+      --shadow-lg: 0 18px 36px rgba(180, 83, 9, 0.14);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-pill: 999px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Noto Sans Devanagari', 'Hind', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    img, svg, canvas {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 0 24px;
+      }
+    }
+
+    /* ---------------- शीर्ष नेविगेशन बार ---------------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 252, 247, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 3px solid var(--amber-bright);
+      color: var(--navy-dark);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+    }
+
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo-wrap {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--radius-md);
+      background: #ffffff;
+      padding: 2px;
+      border: 2px solid var(--amber-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--navy-dark);
+      line-height: 1.25;
+    }
+
+    @media (min-width: 640px) {
+      .brand-title {
+        font-size: 1.35rem;
+      }
+    }
+
+    .brand-sub {
+      margin: 2px 0 0;
+      font-size: 0.78rem;
+      color: var(--amber-dark);
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    @media (min-width: 1040px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-links a:hover {
+      color: var(--amber-dark);
+    }
+
+    /* शीर्ष प्रोपराइटर संपर्क पट्टी (आशुतोष जी ऊपर, गणपत जी नीचे) */
+    .top-contacts-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      align-items: flex-end;
+    }
+
+    .contact-strip-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #ffffff;
+      border: 1.5px solid var(--border-warm);
+      padding: 4px 8px 4px 12px;
+      border-radius: var(--radius-pill);
+      box-shadow: 0 2px 6px rgba(30, 41, 59, 0.05);
+      transition: transform 0.16s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .contact-strip-row:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(30, 41, 59, 0.1);
+      border-color: var(--amber-main);
+    }
+
+    .contact-strip-row.primary-prop {
+      background: #fffbeb;
+      border-color: var(--amber-bright);
+    }
+
+    .contact-call-area {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .contact-strip-label {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+      white-space: nowrap;
+    }
+
+    .contact-strip-label strong {
+      color: var(--amber-dark);
+    }
+
+    .contact-call-area:hover .contact-strip-label {
+      color: var(--blue-call);
+      text-decoration: underline;
+    }
+
+    .contact-strip-row.primary-prop {
+      background: #fffbeb;
+      border-color: var(--amber-bright);
+    }
+
+    .contact-strip-label {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+      white-space: nowrap;
+    }
+
+    .contact-strip-label strong {
+      color: var(--amber-dark);
+    }
+
+    .icon-btn-pair {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ---------------- आइकन एवं सामान्य बटन स्टाइल्स ---------------- */
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .icon-btn:hover {
+      transform: translateY(-1.5px) scale(1.04);
+    }
+
+    .icon-btn:active {
+      transform: scale(0.98);
+    }
+
+    .icon-btn-lg {
+      width: 46px;
+      height: 46px;
+      border-radius: var(--radius-md);
+    }
+
+    .icon-btn-phone {
+      background: linear-gradient(135deg, #3b82f6, var(--blue-call));
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(37, 99, 235, 0.32);
+    }
+
+    .icon-btn-phone:hover {
+      background: linear-gradient(135deg, #60a5fa, var(--blue-call-hover));
+    }
+
+    .icon-btn-wa {
+      background: linear-gradient(135deg, #22c55e, var(--emerald-main));
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(22, 163, 74, 0.34);
+    }
+
+    .icon-btn-wa:hover {
+      background: linear-gradient(135deg, #4ade80, var(--emerald-hover));
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: var(--radius-md);
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      text-align: center;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-call {
+      background: linear-gradient(135deg, #fbbf24, var(--amber-main));
+      color: var(--navy-dark);
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+    }
+
+    .btn-call:hover {
+      background: linear-gradient(135deg, #fcd34d, #fbbf24);
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #22c55e, var(--emerald-main));
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background: linear-gradient(135deg, #4ade80, var(--emerald-hover));
+    }
+
+    .btn-dark {
+      background: var(--navy-dark);
+      color: #ffffff;
+    }
+
+    .btn-dark:hover {
+      background: var(--navy-mid);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .btn-lg {
+      padding: 13px 22px;
+      font-size: 1rem;
+      border-radius: var(--radius-md);
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    .action-icon-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* ---------------- लाइव एनिमेटेड हीरो सेक्शन ---------------- */
+    .hero-section {
+      position: relative;
+      background-color: #fffbeb;
+      color: var(--navy-dark);
+      padding: 36px 0 48px;
+      border-bottom: 4px solid var(--amber-bright);
+      overflow: hidden;
+    }
+
+    @media (min-width: 768px) {
+      .hero-section {
+        padding: 50px 0 58px;
+      }
+    }
+
+    .hero-canvas-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        100deg,
+        rgba(255, 251, 242, 0.93) 0%,
+        rgba(255, 248, 231, 0.84) 55%,
+        rgba(255, 251, 242, 0.58) 100%
+      );
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.9fr;
+        gap: 36px;
+      }
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    .badge-location {
+      background: var(--amber-light);
+      color: #92400e;
+      border: 1px solid #f59e0b;
+    }
+
+    .badge-gst {
+      background: #ffffff;
+      color: var(--navy-dark);
+      border: 1px solid var(--border-warm);
+    }
+
+    .badge-live {
+      background: #fef2f2;
+      color: #b91c1c;
+      border: 1px solid #fca5a5;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #dc2626;
+      animation: pulseDot 1.2s infinite ease-in-out;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(1.35); }
+    }
+
+    .hero-title {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      font-weight: 900;
+      line-height: 1.2;
+      color: var(--navy-dark);
+    }
+
+    @media (min-width: 640px) {
+      .hero-title {
+        font-size: 2.6rem;
+      }
+    }
+
+    .hero-title span {
+      color: var(--amber-dark);
+    }
+
+    .hero-tagline {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #92400e;
+    }
+
+    @media (min-width: 640px) {
+      .hero-tagline {
+        font-size: 1.2rem;
+      }
+    }
+
+    .hero-desc {
+      margin: 0 0 22px;
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+      max-width: 680px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .highlight-chip {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid var(--amber-bright);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .highlight-chip strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--amber-dark);
+      font-weight: 900;
+    }
+
+    .highlight-chip span {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    /* हीरो दायां प्रोपराइटर कार्ड */
+    .hero-card {
+      background: rgba(255, 255, 255, 0.97);
+      color: var(--text-main);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-lg);
+      border: 2.5px solid var(--amber-main);
+    }
+
+    .hero-card-tag {
+      display: inline-block;
+      background: var(--amber-light);
+      color: #92400e;
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 8px;
+    }
+
+    .hero-card-name {
+      margin: 0 0 4px;
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--navy-dark);
+    }
+
+    .hero-card-role {
+      margin: 0 0 14px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .info-list {
+      border-top: 1px dashed var(--border-light);
+      border-bottom: 1px dashed var(--border-light);
+      padding: 12px 0;
+      margin-bottom: 16px;
+      display: grid;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .info-label {
+      color: var(--text-muted);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .info-val {
+      color: var(--navy-dark);
+      font-weight: 800;
+      text-align: right;
+    }
+
+    .card-btn-stack {
+      display: grid;
+      gap: 10px;
+    }
+
+    /* ---------------- लाइव यार्ड एवं मशीनरी दृश्य ---------------- */
+    .yard-showcase-section {
+      background: linear-gradient(180deg, #fffdf9 0%, #f5efe4 100%);
+      color: var(--navy-dark);
+      padding: 44px 0 54px;
+      border-bottom: 3px solid var(--border-warm);
+    }
+
+    .yard-header {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    @media (min-width: 860px) {
+      .yard-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+    }
+
+    .yard-title {
+      margin: 6px 0 4px;
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: var(--navy-dark);
+    }
+
+    @media (min-width: 640px) {
+      .yard-title {
+        font-size: 1.95rem;
+      }
+    }
+
+    .yard-subtitle {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    .yard-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .yard-mode-btn {
+      padding: 9px 14px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid var(--border-warm);
+      background: #ffffff;
+      color: var(--navy-dark);
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .yard-mode-btn:hover {
+      border-color: var(--amber-main);
+      background: var(--amber-light);
+      color: #92400e;
+    }
+
+    .yard-mode-btn.active {
+      background: var(--amber-main);
+      color: #ffffff;
+      border-color: var(--amber-dark);
+      box-shadow: 0 4px 12px rgba(217, 119, 6, 0.28);
+    }
+
+    .yard-stage-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2.5px solid var(--amber-bright);
+      box-shadow: var(--shadow-md);
+      background: #fffbeb;
+    }
+
+    .yard-canvas-wrap {
+      position: relative;
+      width: 100%;
+      height: 300px;
+    }
+
+    @media (min-width: 640px) {
+      .yard-canvas-wrap {
+        height: 380px;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .yard-canvas-wrap {
+        height: 430px;
+      }
+    }
+
+    #live-yard-canvas {
+      width: 100%;
+      height: 100%;
+    }
+
+    .yard-hud-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      background: #ffffff;
+      border-top: 1.5px solid var(--border-light);
+      font-size: 0.86rem;
+    }
+
+    .yard-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #92400e;
+      font-weight: 800;
+    }
+
+    /* ---------------- सामान्य सेक्शन स्टाइल्स ---------------- */
+    .section {
+      padding: 48px 0;
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding: 64px 0;
+      }
+    }
+
+    .section-alt {
+      background-color: var(--bg-muted);
+      border-top: 1px solid var(--border-warm);
+      border-bottom: 1px solid var(--border-warm);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 32px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      color: var(--crimson-main);
+      background: #fee2e2;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      font-weight: 900;
+      color: var(--navy-dark);
+      line-height: 1.25;
+    }
+
+    @media (min-width: 640px) {
+      .section-title {
+        font-size: 2.05rem;
+      }
+    }
+
+    .section-subtitle {
+      margin: 0;
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+    }
+
+    /* ---------------- हमारी मुख्य कंस्ट्रक्शन सामग्री (सफ़ेद फ़ॉन्ट व हाई-कंट्रास्ट) ---------------- */
+    .catalog-showcase-section {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(160deg, #0f172a 0%, #1e293b 55%, #292524 100%);
+      color: #ffffff;
+      border-top: 4px solid var(--amber-bright);
+      border-bottom: 4px solid var(--amber-bright);
+    }
+
+    .catalog-showcase-section .section-header {
+      position: relative;
+      z-index: 2;
+    }
+
+    .catalog-showcase-section .section-kicker {
+      color: #ffffff;
+      background: rgba(217, 119, 6, 0.92);
+      border: 1px solid rgba(254, 243, 199, 0.55);
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    }
+
+    .catalog-showcase-section .section-title {
+      color: #ffffff;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
+    }
+
+    .catalog-showcase-section .section-subtitle {
+      color: #ffffff;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
+    }
+
+    /* ---------------- सामग्री कैटलॉग व फ़िल्टर टैब्स ---------------- */
+    .filter-tabs {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .filter-tab {
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      border: 2px solid rgba(255, 255, 255, 0.45);
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.65);
+      transition: all 0.2s ease;
+    }
+
+    .filter-tab:hover {
+      border-color: var(--amber-bright);
+      background: rgba(217, 119, 6, 0.85);
+      color: #ffffff;
+    }
+
+    .filter-tab.active {
+      background: var(--amber-main);
+      color: #ffffff;
+      border-color: #ffffff;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+
+    .catalog-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .catalog-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .material-card {
+      position: relative;
+      overflow: hidden;
+      background: #0f172a;
+      color: #ffffff;
+      border: 2px solid rgba(255, 255, 255, 0.28);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.32);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 300px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .material-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.42);
+      border-color: var(--amber-bright);
+    }
+
+    .mat-bg-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .mat-bg-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        180deg,
+        rgba(15, 23, 42, 0.62) 0%,
+        rgba(15, 23, 42, 0.80) 48%,
+        rgba(15, 23, 42, 0.94) 100%
+      );
+      pointer-events: none;
+    }
+
+    .mat-card-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      color: #ffffff;
+    }
+
+    .mat-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .mat-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 900;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.82);
+      color: #ffffff;
+      border: 1.5px solid rgba(255, 255, 255, 0.65);
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.75);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    }
+
+    .mat-icon-wrap {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-md);
+      background: rgba(15, 23, 42, 0.88);
+      border: 1.5px solid rgba(255, 255, 255, 0.75);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .mat-title {
+      margin: 0 0 8px;
+      font-size: 1.26rem;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+    }
+
+    .mat-desc {
+      margin: 0 0 14px;
+      font-size: 0.92rem;
+      color: #ffffff;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+    }
+
+    .mat-use-box {
+      background: rgba(15, 23, 42, 0.82);
+      backdrop-filter: blur(4px);
+      border-left: 3.5px solid #ffffff;
+      padding: 10px 12px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 0.85rem;
+      color: #ffffff;
+      text-shadow: 0 1px 5px rgba(0, 0, 0, 0.8);
+      margin-bottom: 16px;
+    }
+
+    .mat-use-box strong {
+      color: #ffffff;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .mat-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-card-select {
+      background: rgba(15, 23, 42, 0.85);
+      color: #ffffff;
+      border: 1.5px solid #ffffff;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .btn-card-select:hover {
+      background: var(--amber-main);
+      color: #ffffff;
+      border-color: #ffffff;
+    }
+
+    /* ---------------- लोड कैलकुलेटर व कोटेशन लेआउट ---------------- */
+    .two-col-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .two-col-grid {
+        grid-template-columns: 1fr 1.15fr;
+        gap: 28px;
+      }
+    }
+
+    .panel-card {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    @media (min-width: 640px) {
+      .panel-card {
+        padding: 28px;
+      }
+    }
+
+    .panel-heading {
+      margin: 0 0 6px;
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--navy-dark);
+    }
+
+    .panel-sub {
+      margin: 0 0 20px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid #cbd5e1;
+      background-color: #f8fafc;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--amber-dark);
+      background-color: #ffffff;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+    }
+
+    textarea.form-control {
+      min-height: 84px;
+      resize: vertical;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 540px) {
+      .form-row-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .stepper-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stepper-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid #cbd5e1;
+      background: var(--bg-muted);
+      color: var(--navy-dark);
+      font-size: 1.35rem;
+      font-weight: 900;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .stepper-btn:hover {
+      background: var(--amber-light);
+      border-color: var(--amber-main);
+    }
+
+    .range-slider {
+      width: 100%;
+      margin-top: 10px;
+      accent-color: var(--amber-dark);
+      cursor: pointer;
+    }
+
+    /* कैलकुलेटर परिणाम बॉक्स */
+    .estimate-box {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      margin-top: 16px;
+      margin-bottom: 16px;
+      border: 2px solid var(--amber-main);
+    }
+
+    .estimate-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .estimate-label {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #fcd34d;
+    }
+
+    .estimate-main-val {
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: #ffffff;
+      margin: 4px 0 6px;
+    }
+
+    .estimate-detail {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      margin: 0;
+    }
+
+    /* व्हाट्सऐप लाइव संदेश पूर्वावलोकन */
+    .preview-box {
+      background: #ecfdf5;
+      border: 1.5px solid #6ee7b7;
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .preview-title {
+      font-size: 0.8rem;
+      font-weight: 900;
+      color: #065f46;
+      margin-bottom: 6px;
+    }
+
+    .preview-text {
+      margin: 0;
+      font-size: 0.86rem;
+      color: #064e3b;
+      white-space: pre-line;
+      line-height: 1.5;
+    }
+
+    .status-banner {
+      display: none;
+      margin-bottom: 14px;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      background: #fef3c7;
+      border: 1px solid #f59e0b;
+      color: #78350f;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .status-banner.show {
+      display: block;
+    }
+
+    /* ---------------- संपर्क कार्ड व फ़ुटर ---------------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 860px) {
+      .contact-grid {
+        grid-template-columns: 1.15fr 1fr;
+      }
+    }
+
+    .address-card {
+      background: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .address-item {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .address-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .address-item span {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--text-muted);
+    }
+
+    .address-item strong {
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--navy-dark);
+    }
+
+    .site-footer {
+      background: var(--navy-dark);
+      color: #cbd5e1;
+      border-top: 4px solid var(--amber-main);
+      padding: 36px 0 24px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #334155;
+    }
+
+    @media (min-width: 768px) {
+      .footer-top {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    .footer-brand {
+      margin: 0 0 6px;
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--amber-main);
+    }
+
+    .footer-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-logo-wrap {
+      width: 64px;
+      height: 64px;
+      border-radius: var(--radius-md);
+      background: #ffffff;
+      padding: 3px;
+      border: 2px solid var(--amber-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .footer-meta {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #e2e8f0;
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: #94a3b8;
+      text-align: center;
+    }
+
+    @media (min-width: 640px) {
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. शीर्ष नेविगेशन बार (सबसे ऊपर आशुतोष जी, उनके ठीक नीचे गणपत जी — फ़ोन व व्हाट्सऐप आइकन के साथ) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-box" aria-label="श्री जय बालाजी सप्लायर्स होम">
+        <div class="brand-logo-wrap">
+          <!-- क्रिस्प इनलाइन SVG लोगो: डंपर ट्रक, ईंटा और गिट्टी क्रेस्ट -->
+          <svg viewBox="0 0 120 120" width="50" height="50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="श्री जय बालाजी सप्लायर्स लोगो">
+            <defs>
+              <linearGradient id="shieldBgHdr" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1e293b" />
+                <stop offset="100%" stop-color="#0f172a" />
+              </linearGradient>
+              <linearGradient id="goldTruckHdr" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fbbf24" />
+                <stop offset="100%" stop-color="#d97706" />
+              </linearGradient>
+            </defs>
+            <path d="M60 6 L108 24 L108 66 C108 92 86 108 60 115 C34 108 12 92 12 66 L12 24 Z" fill="url(#shieldBgHdr)" stroke="#f59e0b" stroke-width="4"/>
+            <path d="M24 68 L42 46 L62 68 Z" fill="#94a3b8"/>
+            <path d="M32 68 L48 52 L66 68 Z" fill="#cbd5e1"/>
+            <g fill="#dc2626" stroke="#7f1d1d" stroke-width="1">
+              <rect x="74" y="54" width="12" height="6" rx="1"/>
+              <rect x="87" y="54" width="12" height="6" rx="1"/>
+              <rect x="78" y="48" width="12" height="6" rx="1"/>
+              <rect x="74" y="60" width="12" height="6" rx="1"/>
+              <rect x="87" y="60" width="12" height="6" rx="1"/>
+            </g>
+            <polygon points="24,52 64,46 60,68 26,68" fill="url(#goldTruckHdr)" stroke="#ffffff" stroke-width="1.2"/>
+            <path d="M66 48 L84 48 L92 58 L92 70 L66 70 Z" fill="#f59e0b" stroke="#ffffff" stroke-width="1.2"/>
+            <polygon points="72,51 82,51 88,58 72,58" fill="#e0f2fe"/>
+            <rect x="22" y="68" width="72" height="5" rx="2" fill="#e2e8f0"/>
+            <circle cx="34" cy="76" r="7" fill="#0f172a" stroke="#fbbf24" stroke-width="2.5"/>
+            <circle cx="52" cy="76" r="7" fill="#0f172a" stroke="#fbbf24" stroke-width="2.5"/>
+            <circle cx="80" cy="76" r="7" fill="#0f172a" stroke="#fbbf24" stroke-width="2.5"/>
+            <rect x="16" y="86" width="88" height="15" rx="4" fill="#f59e0b"/>
+            <text x="60" y="96.5" text-anchor="middle" font-size="8.6" font-weight="900" fill="#0f172a" font-family="sans-serif">SHRI JAI BALAJI</text>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">श्री जय बालाजी सप्लायर्स</h1>
+          <p class="brand-sub">कबरई, महोबा (उ.प्र.) • थोक कंस्ट्रक्शन सामग्री</p>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="मुख्य नेविगेशन">
+        <a href="#live-yard">लाइव मशीनरी</a>
+        <a href="#catalog">सामग्री</a>
+        <a href="#calculator">लोड कैलकुलेटर</a>
+      <!-- शीर्ष प्रोपराइटर संपर्क (पूरा कार्ड क्लिक करने पर सीधे फ़ोन कॉल लगेगी, व्हाट्सऐप आइकन अलग से काम करेगा) -->
+      <div class="top-contacts-stack">
+        <!-- पंक्ति 1 (सबसे ऊपर): आशुतोष कुमार 'बऊआ भैया' -->
+        <div class="contact-strip-row primary-prop">
+          <a href="tel:+919793916479" class="contact-call-area" aria-label="आशुतोष कुमार 'बऊआ भैया' को सीधे कॉल करें (+91-9793916479)" title="आशुतोष कुमार 'बऊआ भैया' को सीधे कॉल करें">
+            <span class="icon-btn icon-btn-phone" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+              </svg>
+            </span>
+            <span class="contact-strip-label">
+              <strong>आशुतोष कुमार 'बऊआ भैया':</strong> +91-9793916479
+            </span>
+          </a>
+          <div class="icon-btn-pair">
+            <a href="https://wa.me/919793916479?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%86%E0%A4%B6%E0%A5%81%E0%A4%A4%E0%A5%8B%E0%A4%B7%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20'%E0%A4%AC%E0%A4%8A%E0%A4%86%20%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE'%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A4%AF%20%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%9C%E0%A5%80%20%E0%A4%B8%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A5%8D%E0%A4%B8%20(%E0%A4%95%E0%A4%AC%E0%A4%B0%E0%A4%88%2C%20%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%AC%E0%A4%BE)%20%E0%A4%B8%E0%A5%87%20%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-wa" aria-label="आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप संदेश भेजें" title="आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप संदेश भेजें">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- पंक्ति 2 (ठीक नीचे): गणपत साहू -->
+        <div class="contact-strip-row">
+          <a href="tel:+919935007243" class="contact-call-area" aria-label="गणपत साहू को सीधे कॉल करें (+91-9935007243)" title="गणपत साहू को सीधे कॉल करें">
+            <span class="icon-btn icon-btn-phone" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+              </svg>
+            </span>
+            <span class="contact-strip-label">
+              <strong>गणपत साहू:</strong> +91-9935007243
+            </span>
+          </a>
+          <div class="icon-btn-pair">
+            <a href="https://wa.me/919935007243?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%97%E0%A4%A3%E0%A4%AA%E0%A4%A4%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A5%82%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A4%AF%20%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%9C%E0%A5%80%20%E0%A4%B8%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A5%8D%E0%A4%B8%20(%E0%A4%95%E0%A4%AC%E0%A4%B0%E0%A4%88%2C%20%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%AC%E0%A4%BE)%20%E0%A4%B8%E0%A5%87%20%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-wa" aria-label="गणपत साहू को व्हाट्सऐप संदेश भेजें" title="गणपत साहू को व्हाट्सऐप संदेश भेजें">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. हीरो सेक्शन (पृष्ठभूमि में लाइव चलते डंपर ट्रक, JCB और क्रशर के साथ) -->
+  <section id="top" class="hero-section">
+    <canvas id="hero-live-canvas" class="hero-canvas-bg" aria-hidden="true"></canvas>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badges">
+          <span class="badge badge-live"><span class="live-dot"></span> लाइव सप्लाई यार्ड चालू</span>
+          <span class="badge badge-location">स्थान: कबरई, महोबा — उ.प्र.</span>
+          <span class="badge badge-gst">GSTIN: 09FHQPK8264Q1Z1</span>
+        </div>
+
+        <h2 class="hero-title">
+          <span>श्री जय बालाजी सप्लायर्स</span> — मजबूत निर्माण का भरोसेमंद आधार
+        </h2>
+
+        <p class="hero-tagline">
+          सभी प्रकार की कंस्ट्रक्शन सामग्री के थोक व्यापारी (गिट्टी, डस्ट, बालू, ईंटा) — कबरई, महोबा (उ.प्र.)
+        </p>
+
+        <p class="hero-desc">
+          मकान, व्यावसायिक भवन, सड़क, पुलिया और बड़े निर्माण कार्यों के लिए उच्च गुणवत्ता की कबरई गिट्टी (0 mm डस्ट, 10mm, 18mm, 20mm, 40mm), केन/बेतवा मौरंग बालू और अव्वल पक्की ईंटों की सीधी थोक सप्लाई एवं त्वरित डंपर डिलीवरी।
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#live-yard" class="btn btn-call btn-lg">
+            लाइव मशीनरी दृश्य देखें
+          </a>
+          <a href="#calculator" class="btn btn-whatsapp btn-lg">
+            लोड कैलकुलेटर व कोटेशन
+          </a>
+        </div>
+
+        <div class="hero-highlights">
+          <div class="highlight-chip">
+            <strong>थोक दरें</strong>
+            <span>सीधी खदान व यार्ड सप्लाई</span>
+          </div>
+          <div class="highlight-chip">
+            <strong>कबरई • महोबा</strong>
+            <span>10 से 18-चक्का डंपर</span>
+          </div>
+          <div class="highlight-chip">
+            <strong>गिट्टी • बालू • ईंटा</strong>
+            <span>पूर्ण निर्माण सामग्री</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- प्रोपराइटर संपर्क कार्ड -->
+      <aside class="hero-card" aria-label="प्रोपराइटर विवरण">
+        <span class="hero-card-tag">आधिकारिक प्रोपराइटरगण</span>
+        <h3 class="hero-card-name">आशुतोष कुमार 'बऊआ भैया' एवं गणपत साहू</h3>
+        <p class="hero-card-role">श्री जय बालाजी सप्लायर्स • कबरई, महोबा (उ.प्र.)</p>
+
+        <div class="info-list">
+          <div class="info-row">
+            <span class="info-label">प्रोपराइटर:</span>
+            <span class="info-val">आशुतोष कुमार 'बऊआ भैया' व गणपत साहू</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">मुख्य स्थान:</span>
+            <span class="info-val">कबरई, महोबा (उ.प्र.)</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">GSTIN:</span>
+            <span class="info-val">09FHQPK8264Q1Z1</span>
+          </div>
+        </div>
+
+        <div class="card-btn-stack">
+          <a href="#quotation" class="btn btn-call btn-full">
+            थोक कोटेशन फ़ॉर्म भरें
+          </a>
+          <a href="#catalog" class="btn btn-dark btn-full">
+            सामग्री सूची देखें
+          </a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 2B. लाइव यार्ड एवं मशीनरी दृश्य (Interactive Live Moving Trucks & Machinery Showcase) -->
+  <section id="live-yard" class="yard-showcase-section">
+    <div class="container">
+      <div class="yard-header">
+        <div>
+          <span class="badge badge-live"><span class="live-dot"></span> लाइव यार्ड ऑपरेशन — कबरई, महोबा</span>
+          <h2 class="yard-title">लाइव यार्ड एवं मशीनरी दृश्य</h2>
+          <p class="yard-subtitle">
+            देखें हमारे यार्ड में JCB मशीन द्वारा गिट्टी-बालू की लोडिंग, 14-चक्का व 18-चक्का हाइड्रोलिक डंपर अनलोडिंग, ईंटा ट्रक सप्लाई और क्रशर कन्वेयर का लाइव संचालन।
+          </p>
+        </div>
+
+        <div class="yard-controls" role="group" aria-label="लाइव मशीनरी मोड चयन">
+          <button type="button" class="yard-mode-btn active" data-yard-mode="all">सभी मशीनें लाइव</button>
+          <button type="button" class="yard-mode-btn" data-yard-mode="dumper">डंपर अनलोडिंग (14 व 18-चक्का)</button>
+          <button type="button" class="yard-mode-btn" data-yard-mode="jcb">JCB लोडिंग</button>
+          <button type="button" class="yard-mode-btn" data-yard-mode="bricks">ईंटा सप्लाई</button>
+        </div>
+      </div>
+
+      <div class="yard-stage-card">
+        <div class="yard-canvas-wrap">
+          <canvas id="live-yard-canvas" aria-label="चलते हुए 14-चक्का व 18-चक्का डंपर ट्रक, JCB और क्रशर का लाइव एनिमेशन"></canvas>
+        </div>
+
+        <div class="yard-hud-bar">
+          <div class="yard-status-pill">
+            <span class="live-dot"></span>
+            <span id="yard-status-text">लाइव स्थिति: कबरई यार्ड में क्रशर, JCB लोडर, 14-चक्का व 18-चक्का डंपर और ईंटा ट्रक सक्रिय हैं</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. सामग्री कैटलॉग व फ़िल्टर टैब्स -->
+  <section id="catalog" class="section catalog-showcase-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">थोक सामग्री सूची</span>
+        <h2 class="section-title">हमारी मुख्य कंस्ट्रक्शन सामग्री</h2>
+        <p class="section-subtitle">
+          श्रेणी चुनकर सामग्री देखें, लोड कैलकुलेटर में जोड़ें या सीधे आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप आइकन से कोटेशन भेजें।
+        </p>
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="सामग्री श्रेणी फ़िल्टर">
+        <button type="button" class="filter-tab active" data-filter="all">सभी सामग्री</button>
+        <button type="button" class="filter-tab" data-filter="gitti">गिट्टी (20mm, 18mm, 10mm, 40mm)</button>
+        <button type="button" class="filter-tab" data-filter="dust">0 mm डस्ट (0 mm Dust)</button>
+        <button type="button" class="filter-tab" data-filter="balu">बालू (मौरंग)</button>
+        <button type="button" class="filter-tab" data-filter="eenta">ईंटा (पक्की लाल)</button>
+      </div>
+
+      <div id="catalog-grid" class="catalog-grid">
+        <!-- कार्ड 1: 20mm गिट्टी (20mm) -->
+        <article class="material-card" data-category="gitti" data-wallpaper="gitti20">
+          <canvas class="mat-bg-canvas" aria-hidden="true"></canvas>
+          <div class="mat-bg-overlay" aria-hidden="true"></div>
+          <div class="mat-card-content">
+            <div>
+              <div class="mat-top">
+                <span class="mat-badge">गिट्टी • 20mm</span>
+                <div class="mat-icon-wrap" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="mat-title">20mm गिट्टी (20mm)</h3>
+              <p class="mat-desc">
+                कबरई की उच्च गुणवत्ता वाली 20mm गिट्टी, जो कंक्रीट मिश्रण, छत स्लैब और बीम ढलाई के लिए मजबूत पकड़ देती है।
+              </p>
+              <div class="mat-use-box">
+                <strong>उपयोग:</strong> आरसीसी छत, कॉलम, बीम और मजबूत नींव ढलाई के लिए।
+              </div>
+            </div>
+            <div class="mat-actions">
+              <a href="https://wa.me/919793916479?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%86%E0%A4%B6%E0%A5%81%E0%A4%A4%E0%A5%8B%E0%A4%B7%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20'%E0%A4%AC%E0%A4%8A%E0%A4%86%20%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE'%20%E0%A4%9C%E0%A5%80%2C%2020mm%20%E0%A4%97%E0%A4%BF%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%80%20(20mm)%20%E0%A4%95%E0%A5%87%20%E0%A4%A5%E0%A5%8B%E0%A4%95%20%E0%A4%B0%E0%A5%87%E0%A4%9F%20%E0%A4%B5%20%E0%A4%A1%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-wa" aria-label="20mm गिट्टी का व्हाट्सऐप कोटेशन" title="20mm गिट्टी का व्हाट्सऐप कोटेशन">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-card-select btn-sm select-mat-btn" data-material="20mm गिट्टी (20mm)" data-label="20mm गिट्टी (20mm)">
+                कैलकुलेटर में चुनें
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- कार्ड 2: 18mm गिट्टी (18mm) -->
+        <article class="material-card" data-category="gitti" data-wallpaper="gitti18">
+          <canvas class="mat-bg-canvas" aria-hidden="true"></canvas>
+          <div class="mat-bg-overlay" aria-hidden="true"></div>
+          <div class="mat-card-content">
+            <div>
+              <div class="mat-top">
+                <span class="mat-badge">गिट्टी • 18mm</span>
+                <div class="mat-icon-wrap" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="12" cy="12" r="8"></circle>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="mat-title">18mm गिट्टी (18mm)</h3>
+              <p class="mat-desc">
+                सघन कंक्रीट भराव और मजबूत संरचना के लिए ग्रेडेड 18mm गिट्टी, जो पिलर और आरसीसी कार्यों के लिए उपयुक्त है।
+              </p>
+              <div class="mat-use-box">
+                <strong>उपयोग:</strong> आरसीसी, पिलर व संरचनात्मक कार्य के लिए।
+              </div>
+            </div>
+            <div class="mat-actions">
+              <a href="https://wa.me/919793916479?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%86%E0%A4%B6%E0%A5%81%E0%A4%A4%E0%A5%8B%E0%A4%B7%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20'%E0%A4%AC%E0%A4%8A%E0%A4%86%20%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE'%20%E0%A4%9C%E0%A5%80%2C%2018mm%20%E0%A4%97%E0%A4%BF%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%80%20(18mm)%20%E0%A4%95%E0%A5%87%20%E0%A4%A5%E0%A5%8B%E0%A4%95%20%E0%A4%B0%E0%A5%87%E0%A4%9F%20%E0%A4%B5%20%E0%A4%A1%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-wa" aria-label="18mm गिट्टी का व्हाट्सऐप कोटेशन" title="18mm गिट्टी का व्हाट्सऐप कोटेशन">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-card-select btn-sm select-mat-btn" data-material="18mm गिट्टी (18mm)" data-label="18mm गिट्टी (18mm)">
+                कैलकुलेटर में चुनें
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- कार्ड 3: 10mm व 40mm गिट्टी -->
+        <article class="material-card" data-category="gitti" data-wallpaper="gitti10_40">
+          <canvas class="mat-bg-canvas" aria-hidden="true"></canvas>
+          <div class="mat-bg-overlay" aria-hidden="true"></div>
+          <div class="mat-card-content">
+            <div>
+              <div class="mat-top">
+                <span class="mat-badge">गिट्टी • 10mm व 40mm</span>
+                <div class="mat-icon-wrap" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="mat-title">10mm गिट्टी एवं 40mm गिट्टी</h3>
+              <p class="mat-desc">
+                सड़क निर्माण, सोलिंग, सब-बेस और बारीक फिनिशिंग के लिए कबरई की 10mm तथा 40mm ग्रेडेड गिट्टी थोक में उपलब्ध है।
+              </p>
+              <div class="mat-use-box">
+                <strong>उपयोग:</strong> सड़क बेस, सोलिंग, ब्लॉक वर्क और हैवी फाउंडेशन में।
+              </div>
+            </div>
+            <div class="mat-actions">
+              <a href="https://wa.me/919793916479?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%86%E0%A4%B6%E0%A5%81%E0%A4%A4%E0%A5%8B%E0%A4%B7%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20'%E0%A4%AC%E0%A4%8A%E0%A4%86%20%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE'%20%E0%A4%9C%E0%A5%80%2C%2010mm%20%E0%A4%B5%2040mm%20%E0%A4%97%E0%A4%BF%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%A5%E0%A5%8B%E0%A4%95%20%E0%A4%B0%E0%A5%87%E0%A4%9F%20%E0%A4%B5%20%E0%A4%A1%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-wa" aria-label="10mm व 40mm गिट्टी का व्हाट्सऐप कोटेशन" title="10mm व 40mm गिट्टी का व्हाट्सऐप कोटेशन">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-card-select btn-sm select-mat-btn" data-material="10mm व 40mm गिट्टी" data-label="10mm गिट्टी एवं 40mm गिट्टी">
+                कैलकुलेटर में चुनें
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- कार्ड 4: 0 mm डस्ट (0 mm Dust) -->
+        <article class="material-card" data-category="dust" data-wallpaper="dust0">
+          <canvas class="mat-bg-canvas" aria-hidden="true"></canvas>
+          <div class="mat-bg-overlay" aria-hidden="true"></div>
+          <div class="mat-card-content">
+            <div>
+              <div class="mat-top">
+                <span class="mat-badge">0 mm डस्ट (0 mm Dust)</span>
+                <div class="mat-icon-wrap" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M3 17h18"></path>
+                    <path d="M5 13h14"></path>
+                    <path d="M8 9h8"></path>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="mat-title">0 mm डस्ट (0 mm Dust)</h3>
+              <p class="mat-desc">
+                कबरई क्रशर से प्राप्त बारीक 0 mm स्टोन डस्ट, जो कॉम्पैक्शन, लेयरिंग और इंटरलॉकिंग/बेस तैयारी में बेहतरीन पकड़ देती है।
+              </p>
+              <div class="mat-use-box">
+                <strong>उपयोग:</strong> क्रशर डस्ट / फिलिंग व बेस वर्क के लिए।
+              </div>
+            </div>
+            <div class="mat-actions">
+              <a href="https://wa.me/919793916479?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%86%E0%A4%B6%E0%A5%81%E0%A4%A4%E0%A5%8B%E0%A4%B7%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20'%E0%A4%AC%E0%A4%8A%E0%A4%86%20%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE'%20%E0%A4%9C%E0%A5%80%2C%200%20mm%20%E0%A4%A1%E0%A4%B8%E0%A5%8D%E0%A4%9F%20(0%20mm%20Dust)%20%E0%A4%95%E0%A5%87%20%E0%A4%A5%E0%A5%8B%E0%A4%95%20%E0%A4%B0%E0%A5%87%E0%A4%9F%20%E0%A4%B5%20%E0%A4%A1%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-wa" aria-label="0 mm डस्ट का व्हाट्सऐप कोटेशन" title="0 mm डस्ट का व्हाट्सऐप कोटेशन">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-card-select btn-sm select-mat-btn" data-material="0 mm डस्ट (0 mm Dust)" data-label="0 mm डस्ट (0 mm Dust)">
+                कैलकुलेटर में चुनें
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- कार्ड 5: केन / बेतवा मौरंग बालू -->
+        <article class="material-card" data-category="balu" data-wallpaper="balu">
+          <canvas class="mat-bg-canvas" aria-hidden="true"></canvas>
+          <div class="mat-bg-overlay" aria-hidden="true"></div>
+          <div class="mat-card-content">
+            <div>
+              <div class="mat-top">
+                <span class="mat-badge">बालू (Sand)</span>
+                <div class="mat-icon-wrap" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M2 16c4-3 8-3 12 0s8 3 8 0"></path>
+                    <path d="M2 11c4-3 8-3 12 0s8 3 8 0"></path>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="mat-title">केन / बेतवा मौरंग बालू (मोटा दाना)</h3>
+              <p class="mat-desc">
+                स्वच्छ, मिट्टी-रहित सुनहरी लाल मौरंग बालू, जो सीमेंट के साथ जबरदस्त पकड़ और टिकाऊ मजबूती देती है।
+              </p>
+              <div class="mat-use-box">
+                <strong>उपयोग:</strong> छत ढलाई, बीम-कॉलम कंक्रीट और मजबूत ईंट जुड़ाई कार्य में।
+              </div>
+            </div>
+            <div class="mat-actions">
+              <a href="https://wa.me/919793916479?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%86%E0%A4%B6%E0%A5%81%E0%A4%A4%E0%A5%8B%E0%A4%B7%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20'%E0%A4%AC%E0%A4%8A%E0%A4%86%20%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE'%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%8C%E0%A4%B0%E0%A4%82%E0%A4%97%20%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A5%82%20%E0%A4%95%E0%A5%87%20%E0%A4%A5%E0%A5%8B%E0%A4%95%20%E0%A4%B0%E0%A5%87%E0%A4%9F%20%E0%A4%B5%20%E0%A4%A1%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-wa" aria-label="मौरंग बालू का व्हाट्सऐप कोटेशन" title="मौरंग बालू का व्हाट्सऐप कोटेशन">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-card-select btn-sm select-mat-btn" data-material="बालू (सैंड)" data-label="केन / बेतवा मौरंग बालू">
+                कैलकुलेटर में चुनें
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- कार्ड 6: अव्वल लाल ईंटा -->
+        <article class="material-card" data-category="eenta" data-wallpaper="eenta">
+          <canvas class="mat-bg-canvas" aria-hidden="true"></canvas>
+          <div class="mat-bg-overlay" aria-hidden="true"></div>
+          <div class="mat-card-content">
+            <div>
+              <div class="mat-top">
+                <span class="mat-badge">ईंटा (Bricks)</span>
+                <div class="mat-icon-wrap" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <rect x="2" y="7" width="20" height="10" rx="2"></rect>
+                    <path d="M12 7v10"></path>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="mat-title">अव्वल दर्जे की पक्की लाल ईंटा</h3>
+              <p class="mat-desc">
+                समान आकार, तीखे किनारे और उच्च भार सहन क्षमता वाली पक्की लाल ईंटें, जो सीधी भट्ठे से थोक में उपलब्ध हैं।
+              </p>
+              <div class="mat-use-box">
+                <strong>उपयोग:</strong> मकान की बाहरी व भीतरी दीवारें, बाउंड्री वॉल, कमरे और गोदाम निर्माण में।
+              </div>
+            </div>
+            <div class="mat-actions">
+              <a href="https://wa.me/919793916479?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%86%E0%A4%B6%E0%A5%81%E0%A4%A4%E0%A5%8B%E0%A4%B7%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20'%E0%A4%AC%E0%A4%8A%E0%A4%86%20%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE'%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%B2%E0%A4%BE%E0%A4%B2%20%E0%A4%88%E0%A4%82%E0%A4%9F%E0%A4%BE%20%E0%A4%95%E0%A5%87%20%E0%A4%A5%E0%A5%8B%E0%A4%95%20%E0%A4%B0%E0%A5%87%E0%A4%9F%20%E0%A4%B5%20%E0%A4%A1%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-wa" aria-label="पक्की लाल ईंटा का व्हाट्सऐप कोटेशन" title="पक्की लाल ईंटा का व्हाट्सऐप कोटेशन">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-card-select btn-sm select-mat-btn" data-material="ईंटा (ब्रिक्स)" data-label="अव्वल दर्जे की पक्की लाल ईंटा">
+                कैलकुलेटर में चुनें
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. वाहन एवं मात्रा लोड कैलकुलेटर + 5. थोक कोटेशन एवं ऑर्डर फ़ॉर्म -->
+  <section id="calculator" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">तुरंत अनुमान व बुकिंग</span>
+        <h2 class="section-title">वाहन एवं मात्रा लोड कैलकुलेटर और थोक कोटेशन</h2>
+        <p class="section-subtitle">
+          ट्रैक्टर ट्रॉली से लेकर 14-चक्का और 18-चक्का वाहन तक अनुमानित मात्रा देखें और सीधे आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप भेजें।
+        </p>
+      </div>
+
+      <div id="selection-status" class="status-banner" role="status"></div>
+
+      <div class="two-col-grid">
+        <!-- 4. वाहन एवं मात्रा लोड कैलकुलेटर -->
+        <div class="panel-card">
+          <h3 class="panel-heading">वाहन एवं मात्रा लोड कैलकुलेटर</h3>
+          <p class="panel-sub">
+            सामग्री, वाहन प्रकार और गाड़ियों की संख्या चुनकर अनुमानित मात्रा प्राप्त करें।
+          </p>
+
+          <div class="form-group">
+            <label for="calc-material" class="form-label">सामग्री का प्रकार चुनें</label>
+            <select id="calc-material" class="form-control">
+              <option value="20mm गिट्टी (20mm)">20mm गिट्टी (20mm)</option>
+              <option value="18mm गिट्टी (18mm)">18mm गिट्टी (18mm)</option>
+              <option value="10mm व 40mm गिट्टी">10mm व 40mm गिट्टी</option>
+              <option value="0 mm डस्ट (0 mm Dust)">0 mm डस्ट (0 mm Dust)</option>
+              <option value="बालू (सैंड)">बालू (सैंड)</option>
+              <option value="ईंटा (ब्रिक्स)">ईंटा (ब्रिक्स)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="calc-vehicle" class="form-label">वाहन का प्रकार चुनें</label>
+            <select id="calc-vehicle" class="form-control">
+              <option value="ट्रैक्टर ट्रॉली">ट्रैक्टर ट्रॉली</option>
+              <option value="6-चक्का ट्रक">6-चक्का ट्रक</option>
+              <option value="10-चक्का डंपर">10-चक्का डंपर</option>
+              <option value="12-चक्का डंपर">12-चक्का डंपर</option>
+              <option value="14-चक्का (14 Chakka)" selected>14-चक्का (14 Chakka)</option>
+              <option value="18-चक्का (18 Chakka)">18-चक्का (18 Chakka)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="calc-trips" class="form-label">गाड़ियों की संख्या (ट्रिप / लोड)</label>
+            <div class="stepper-row">
+              <button type="button" id="trips-minus" class="stepper-btn" aria-label="गाड़ी घटाएं">−</button>
+              <input id="calc-trips" type="number" min="1" max="50" value="2" class="form-control" style="text-align:center;font-weight:900;" />
+              <button type="button" id="trips-plus" class="stepper-btn" aria-label="गाड़ी बढ़ाएं">+</button>
+            </div>
+            <input id="calc-trips-range" type="range" min="1" max="25" value="2" class="range-slider" aria-label="गाड़ियों की संख्या स्लाइडर" />
+          </div>
+
+          <!-- अनुमानित परिणाम बॉक्स -->
+          <div class="estimate-box" aria-live="polite">
+            <div class="estimate-top">
+              <span class="estimate-label">अनुमानित मात्रा (लगभग)</span>
+              <span id="calc-badge-text" class="badge badge-location">14-चक्का (14 Chakka) × 2</span>
+            </div>
+            <div id="calc-result-main" class="estimate-main-val">लगभग 1,900 घन फुट (CFT)</div>
+            <p id="calc-result-sub" class="estimate-detail">
+              सामग्री: 20mm गिट्टी (20mm) • वाहन: 14-चक्का (14 Chakka) × 2 गाड़ी • अनुमानित भार: ~85.5 टन
+            </p>
+          </div>
+
+          <div class="card-btn-stack">
+            <button type="button" id="apply-calc-to-form-btn" class="btn btn-dark btn-full">
+              यह अनुमान कोटेशन फ़ॉर्म में भरें
+            </button>
+            <a href="#quotation" class="btn btn-whatsapp btn-full">
+              कोटेशन पूर्वावलोकन तैयार करें
+            </a>
+          </div>
+        </div>
+
+        <!-- 5. थोक कोटेशन एवं ऑर्डर फ़ॉर्म -->
+        <div id="quotation" class="panel-card">
+          <h3 class="panel-heading">थोक कोटेशन एवं ऑर्डर फ़ॉर्म</h3>
+          <p class="panel-sub">
+            अपना विवरण भरें और नीचे दिए गए फ़ोन या व्हाट्सऐप आइकन से सीधे आशुतोष कुमार 'बऊआ भैया' को भेजें।
+          </p>
+
+          <form id="quotation-form" novalidate>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cust-name" class="form-label">आपका नाम *</label>
+                <input id="cust-name" type="text" placeholder="उदा. राजेश शर्मा" class="form-control" />
+              </div>
+
+              <div class="form-group">
+                <label for="cust-phone" class="form-label">मोबाइल नंबर *</label>
+                <input id="cust-phone" type="tel" placeholder="उदा. 98XXXXXXXX" class="form-control" />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cust-location" class="form-label">साइट / डिलीवरी स्थान</label>
+                <input id="cust-location" type="text" placeholder="कबरई / महोबा / अन्य स्थान" class="form-control" />
+              </div>
+
+              <div class="form-group">
+                <label for="cust-material" class="form-label">सामग्री का प्रकार</label>
+                <select id="cust-material" class="form-control">
+                  <option value="20mm गिट्टी (20mm)">20mm गिट्टी (20mm)</option>
+                  <option value="18mm गिट्टी (18mm)">18mm गिट्टी (18mm)</option>
+                  <option value="10mm व 40mm गिट्टी">10mm व 40mm गिट्टी</option>
+                  <option value="0 mm डस्ट (0 mm Dust)">0 mm डस्ट (0 mm Dust)</option>
+                  <option value="बालू (सैंड)">बालू (सैंड)</option>
+                  <option value="ईंटा (ब्रिक्स)">ईंटा (ब्रिक्स)</option>
+                  <option value="20mm, 18mm गिट्टी, 0 mm डस्ट, बालू व ईंटा (संपूर्ण पैकेज)">20mm, 18mm गिट्टी, 0 mm डस्ट, बालू व ईंटा (संपूर्ण पैकेज)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cust-quantity" class="form-label">अनुमानित मात्रा / वाहन (ट्रैक्टर ट्रॉली से 18-चक्का तक)</label>
+              <input id="cust-quantity" type="text" value="2 गाड़ी 14-चक्का (14 Chakka) (लगभग 1,900 घन फुट)" placeholder="उदा. 2 गाड़ी 14-चक्का या 18-चक्का" class="form-control" />
+            </div>
+
+            <div class="form-group">
+              <label for="cust-message" class="form-label">अतिरिक्त संदेश</label>
+              <textarea id="cust-message" placeholder="डिलीवरी समय, साइट निर्देश या थोक दर संबंधी कोई विशेष जानकारी लिखें..."></textarea>
+            </div>
+
+            <!-- लाइव व्हाट्सऐप संदेश पूर्वावलोकन -->
+            <div class="preview-box">
+              <div class="preview-title">व्हाट्सऐप कोटेशन संदेश पूर्वावलोकन:</div>
+              <p id="wa-preview-text" class="preview-text"></p>
+            </div>
+
+            <div id="form-error-msg" class="status-banner" role="alert"></div>
+
+            <div class="action-icon-row">
+              <a id="direct-wa-send-link" href="https://wa.me/919793916479" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-lg icon-btn-wa" aria-label="आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप पर कोटेशन भेजें" title="आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप पर कोटेशन भेजें">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+                </svg>
+              </a>
+              <a href="tel:+919793916479" class="icon-btn icon-btn-lg icon-btn-phone" aria-label="आशुतोष कुमार 'बऊआ भैया' को फ़ोन करें" title="आशुतोष कुमार 'बऊआ भैया' को फ़ोन करें">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+                </svg>
+              </a>
+              <button type="button" id="send-quotation-wa-btn" class="btn btn-dark" style="flex:1;min-width:190px;height:46px;">
+                कोटेशन विवरण सत्यापित करें
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. संपर्क कार्ड एवं आधिकारिक फ़ुटर -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">संपर्क एवं कार्यालय</span>
+        <h2 class="section-title">श्री जय बालाजी सप्लायर्स से संपर्क करें</h2>
+        <p class="section-subtitle">
+          थोक बुकिंग, आज के रेट या साइट डिलीवरी के लिए आशुतोष कुमार 'बऊआ भैया' से सीधे फ़ोन या व्हाट्सऐप आइकन द्वारा संपर्क करें।
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="address-card">
+          <h3 class="panel-heading">फर्म एवं कार्यालय विवरण</h3>
+          <div class="address-item">
+            <span>फर्म का नाम</span>
+            <strong>श्री जय बालाजी सप्लायर्स</strong>
+          </div>
+          <div class="address-item">
+            <span>कार्य क्षेत्र / स्थान</span>
+            <strong>कबरई, महोबा (उत्तर प्रदेश) 210427</strong>
+          </div>
+          <div class="address-item">
+            <span>कार्यालय पता</span>
+            <strong>इलाहाबाद बैंक के पीछे, गांधी नगर, महोबा (उ.प्र.) 210427</strong>
+          </div>
+          <div class="address-item">
+            <span>GSTIN नंबर</span>
+            <strong>09FHQPK8264Q1Z1</strong>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <span class="hero-card-tag">फर्म के प्रोपराइटरगण</span>
+          <h3 class="hero-card-name">आशुतोष कुमार 'बऊआ भैया' एवं गणपत साहू</h3>
+          <p class="hero-card-role">प्रोपराइटरगण — श्री जय बालाजी सप्लायर्स</p>
+
+          <div class="info-list">
+            <div class="info-row">
+              <span class="info-label">प्रोपराइटर 1:</span>
+              <span class="info-val">आशुतोष कुमार 'बऊआ भैया' (9793916479)</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">प्रोपराइटर 2:</span>
+              <span class="info-val">गणपत साहू</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">सामग्री व वाहन:</span>
+              <span class="info-val">0 mm डस्ट, 10mm, 18mm, 20mm, 40mm, बालू, ईंटा • 14 व 18-चक्का</span>
+            </div>
+          </div>
+
+          <div class="action-icon-row">
+            <a href="tel:+919793916479" class="icon-btn icon-btn-lg icon-btn-phone" aria-label="आशुतोष कुमार 'बऊआ भैया' को फ़ोन करें" title="आशुतोष कुमार 'बऊआ भैया' को फ़ोन करें">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/919793916479?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%86%E0%A4%B6%E0%A5%81%E0%A4%A4%E0%A5%8B%E0%A4%B7%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20'%E0%A4%AC%E0%A4%8A%E0%A4%86%20%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE'%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A4%AF%20%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%9C%E0%A5%80%20%E0%A4%B8%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A5%8D%E0%A4%B8%20(%E0%A4%95%E0%A4%AC%E0%A4%B0%E0%A4%88%2C%20%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%AC%E0%A4%BE)%20%E0%A4%B8%E0%A5%87%20%E0%A4%A5%E0%A5%8B%E0%A4%95%20%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%87%20%E0%A4%B0%E0%A5%87%E0%A4%9F%20%E0%A4%B5%20%E0%A4%AC%E0%A5%81%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-lg icon-btn-wa" aria-label="आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप संदेश भेजें" title="आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप संदेश भेजें">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+              </svg>
+            </a>
+            <span style="font-size:0.86rem;font-weight:800;color:var(--navy-dark);">
+              आशुतोष कुमार 'बऊआ भैया' (9793916479)
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- फ़ुटर (स्व-संपूर्ण SVG लोगो सहित) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-row">
+          <div class="footer-logo-wrap">
+            <svg viewBox="0 0 120 120" width="56" height="56" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="श्री जय बालाजी सप्लायर्स लोगो">
+              <path d="M60 6 L108 24 L108 66 C108 92 86 108 60 115 C34 108 12 92 12 66 L12 24 Z" fill="#0f172a" stroke="#f59e0b" stroke-width="4"/>
+              <path d="M24 68 L42 46 L62 68 Z" fill="#94a3b8"/>
+              <path d="M32 68 L48 52 L66 68 Z" fill="#cbd5e1"/>
+              <g fill="#dc2626">
+                <rect x="74" y="54" width="12" height="6" rx="1"/>
+                <rect x="87" y="54" width="12" height="6" rx="1"/>
+                <rect x="78" y="48" width="12" height="6" rx="1"/>
+                <rect x="74" y="60" width="12" height="6" rx="1"/>
+                <rect x="87" y="60" width="12" height="6" rx="1"/>
+              </g>
+              <polygon points="24,52 64,46 60,68 26,68" fill="#f59e0b" stroke="#ffffff" stroke-width="1.2"/>
+              <path d="M66 48 L84 48 L92 58 L92 70 L66 70 Z" fill="#fbbf24" stroke="#ffffff" stroke-width="1.2"/>
+              <polygon points="72,51 82,51 88,58 72,58" fill="#e0f2fe"/>
+              <rect x="22" y="68" width="72" height="5" rx="2" fill="#e2e8f0"/>
+              <circle cx="34" cy="76" r="7" fill="#0f172a" stroke="#fbbf24" stroke-width="2.5"/>
+              <circle cx="52" cy="76" r="7" fill="#0f172a" stroke="#fbbf24" stroke-width="2.5"/>
+              <circle cx="80" cy="76" r="7" fill="#0f172a" stroke="#fbbf24" stroke-width="2.5"/>
+              <rect x="16" y="86" width="88" height="15" rx="4" fill="#f59e0b"/>
+              <text x="60" y="96.5" text-anchor="middle" font-size="8.6" font-weight="900" fill="#0f172a" font-family="sans-serif">SHRI JAI BALAJI</text>
+            </svg>
+          </div>
+          <div>
+            <h3 class="footer-brand">श्री जय बालाजी सप्लायर्स</h3>
+            <p class="footer-meta">
+              कबरई, महोबा (उ.प्र.) • इलाहाबाद बैंक के पीछे, गांधी नगर, महोबा (उ.प्र.) 210427 • GSTIN: 09FHQPK8264Q1Z1
+            </p>
+            <p class="footer-meta" style="margin-top: 4px; color: #fcd34d; font-weight: 700;">
+              प्रोपराइटरगण: आशुतोष कुमार 'बऊआ भैया' एवं गणपत साहू
+            </p>
+          </div>
+        </div>
+
+        <div class="action-icon-row">
+          <a href="tel:+919793916479" class="icon-btn icon-btn-lg icon-btn-phone" aria-label="आशुतोष कुमार 'बऊआ भैया' को फ़ोन करें" title="आशुतोष कुमार 'बऊआ भैया' को फ़ोन करें">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/919793916479?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%86%E0%A4%B6%E0%A5%81%E0%A4%A4%E0%A5%8B%E0%A4%B7%20%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%20'%E0%A4%AC%E0%A4%8A%E0%A4%86%20%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE'%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A4%AF%20%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%9C%E0%A5%80%20%E0%A4%B8%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A5%8D%E0%A4%B8%20(%E0%A4%95%E0%A4%AC%E0%A4%B0%E0%A4%88%2C%20%E0%A4%AE%E0%A4%B9%E0%A5%8B%E0%A4%AC%E0%A4%BE)%20%E0%A4%B8%E0%A5%87%20%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn-lg icon-btn-wa" aria-label="आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप संदेश भेजें" title="आशुतोष कुमार 'बऊआ भैया' को व्हाट्सऐप संदेश भेजें">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© श्री जय बालाजी सप्लायर्स, कबरई, महोबा (उ.प्र.)। सर्वाधिकार सुरक्षित।</span>
+        <span>प्रोपराइटरगण: आशुतोष कुमार 'बऊआ भैया' एवं गणपत साहू</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      /* =====================================================================
+         भाग 0: प्रत्येक सामग्री कार्ड के लिए रियलिस्टिक वॉलपेपर टेक्सचर जनरेटर
+         ===================================================================== */
+      function seededRandom(seed) {
+        let s = seed % 2147483647;
+        if (s <= 0) s += 2147483646;
+        return function () {
+          s = (s * 16807) % 2147483647;
+          return (s - 1) / 2147483646;
+        };
+      }
+
+      function drawAngularStone(ctx, cx, cy, radius, rand, palette) {
+        const sides = 5 + Math.floor(rand() * 4);
+        const baseColor = palette[Math.floor(rand() * palette.length)];
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(rand() * Math.PI * 2);
+
+        ctx.beginPath();
+        for (let i = 0; i < sides; i++) {
+          const ang = (i / sides) * Math.PI * 2;
+          const r = radius * (0.68 + rand() * 0.45);
+          const px = Math.cos(ang) * r;
+          const py = Math.sin(ang) * r;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+
+        ctx.fillStyle = baseColor;
+        ctx.fill();
+
+        // क्रिस्टल हाईलाइट और गहरा किनारा (3D पत्थर लुक)
+        ctx.lineWidth = Math.max(1, radius * 0.1);
+        ctx.strokeStyle = 'rgba(15, 23, 42, 0.55)';
+        ctx.stroke();
+
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.16)';
+        ctx.beginPath();
+        ctx.arc(-radius * 0.22, -radius * 0.22, radius * 0.35, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.restore();
+      }
+
+      function renderMaterialWallpaper(card) {
+        const canvas = card.querySelector('.mat-bg-canvas');
+        if (!canvas) return;
+        const type = card.getAttribute('data-wallpaper') || 'gitti20';
+        const rect = card.getBoundingClientRect();
+        const w = Math.max(280, Math.floor(rect.width));
+        const h = Math.max(260, Math.floor(rect.height));
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        const ctx = canvas.getContext('2d');
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const granitePalette = ['#334155', '#475569', '#64748b', '#94a3b8', '#1e293b', '#78716c'];
+
+        if (type === 'gitti20') {
+          const rand = seededRandom(2020);
+          ctx.fillStyle = '#1e293b';
+          ctx.fillRect(0, 0, w, h);
+          const count = Math.floor((w * h) / 210);
+          for (let i = 0; i < count; i++) {
+            drawAngularStone(ctx, rand() * w, rand() * h, 9 + rand() * 7, rand, granitePalette);
+          }
+        } else if (type === 'gitti18') {
+          const rand = seededRandom(1818);
+          ctx.fillStyle = '#27303f';
+          ctx.fillRect(0, 0, w, h);
+          const count = Math.floor((w * h) / 165);
+          for (let i = 0; i < count; i++) {
+            drawAngularStone(ctx, rand() * w, rand() * h, 7.5 + rand() * 5.5, rand, granitePalette);
+          }
+        } else if (type === 'gitti10_40') {
+          // बाईं तरफ बारीक 10mm गिट्टी और दाईं तरफ बड़ी 40mm गिट्टी का विभाजित वॉलपेपर
+          const rand = seededRandom(1040);
+          ctx.fillStyle = '#1e293b';
+          ctx.fillRect(0, 0, w, h);
+
+          const halfW = w * 0.5;
+          const fineCount = Math.floor((halfW * h) / 95);
+          for (let i = 0; i < fineCount; i++) {
+            drawAngularStone(ctx, rand() * halfW, rand() * h, 4.5 + rand() * 3.5, rand, granitePalette);
+          }
+          const coarseCount = Math.floor((halfW * h) / 480);
+          for (let i = 0; i < coarseCount; i++) {
+            drawAngularStone(ctx, halfW + rand() * halfW, rand() * h, 14 + rand() * 9, rand, granitePalette);
+          }
+          ctx.strokeStyle = 'rgba(251, 191, 36, 0.55)';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(halfW, 0);
+          ctx.lineTo(halfW, h);
+          ctx.stroke();
+        } else if (type === 'dust0') {
+          // बारीक 0 mm क्रशर स्टोन डस्ट टेक्सचर
+          const rand = seededRandom(900);
+          const grad = ctx.createLinearGradient(0, 0, w, h);
+          grad.addColorStop(0, '#64748b');
+          grad.addColorStop(0.5, '#94a3b8');
+          grad.addColorStop(1, '#475569');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, w, h);
+
+          // डस्ट के टीले की लहरदार छाया
+          ctx.fillStyle = 'rgba(30, 41, 59, 0.25)';
+          ctx.beginPath();
+          ctx.moveTo(0, h * 0.65);
+          ctx.quadraticCurveTo(w * 0.45, h * 0.22, w, h * 0.58);
+          ctx.lineTo(w, h);
+          ctx.lineTo(0, h);
+          ctx.closePath();
+          ctx.fill();
+
+          const grains = Math.floor((w * h) / 14);
+          for (let i = 0; i < grains; i++) {
+            const gx = rand() * w;
+            const gy = rand() * h;
+            const gr = 0.8 + rand() * 1.6;
+            ctx.fillStyle = rand() > 0.5 ? 'rgba(241, 245, 249, 0.45)' : 'rgba(15, 23, 42, 0.45)';
+            ctx.fillRect(gx, gy, gr, gr);
+          }
+        } else if (type === 'balu') {
+          // सुनहरी लाल केन/बेतवा मौरंग बालू के रेत के टीले व मोटे दाने
+          const rand = seededRandom(777);
+          const sandGrad = ctx.createLinearGradient(0, 0, w, h);
+          sandGrad.addColorStop(0, '#f59e0b');
+          sandGrad.addColorStop(0.45, '#d97706');
+          sandGrad.addColorStop(1, '#92400e');
+          ctx.fillStyle = sandGrad;
+          ctx.fillRect(0, 0, w, h);
+
+          // रेत के टीले की लहरें
+          for (let d = 0; d < 5; d++) {
+            const yBase = (d / 5) * h + 20;
+            ctx.fillStyle = d % 2 === 0 ? 'rgba(254, 243, 199, 0.22)' : 'rgba(120, 53, 15, 0.26)';
+            ctx.beginPath();
+            ctx.moveTo(0, yBase);
+            ctx.bezierCurveTo(w * 0.3, yBase - 24, w * 0.7, yBase + 24, w, yBase - 8);
+            ctx.lineTo(w, h);
+            ctx.lineTo(0, h);
+            ctx.closePath();
+            ctx.fill();
+          }
+
+          const sandPalette = ['#fef3c7', '#fde68a', '#f59e0b', '#b45309', '#78350f', '#dc2626'];
+          const grains = Math.floor((w * h) / 18);
+          for (let i = 0; i < grains; i++) {
+            const gx = rand() * w;
+            const gy = rand() * h;
+            const gr = 1.1 + rand() * 2.1;
+            ctx.fillStyle = sandPalette[Math.floor(rand() * sandPalette.length)];
+            ctx.beginPath();
+            ctx.arc(gx, gy, gr, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        } else if (type === 'eenta') {
+          // अव्वल पक्की लाल ईंटों की दीवार (रनिंग बॉन्ड पैटर्न)
+          const rand = seededRandom(555);
+          ctx.fillStyle = '#451a03';
+          ctx.fillRect(0, 0, w, h);
+
+          const brickW = 48;
+          const brickH = 20;
+          const mortar = 3;
+          const brickColors = ['#b91c1c', '#dc2626', '#991b1b', '#c2410c', '#a11d1d'];
+
+          let row = 0;
+          for (let y = 0; y < h + brickH; y += brickH + mortar) {
+            const offset = (row % 2 === 0) ? 0 : -(brickW / 2);
+            for (let x = offset; x < w + brickW; x += brickW + mortar) {
+              const col = brickColors[Math.floor(rand() * brickColors.length)];
+              ctx.fillStyle = col;
+              ctx.fillRect(x, y, brickW, brickH);
+
+              // ईंट की किनारी व भट्ठा टेक्सचर
+              ctx.fillStyle = 'rgba(254, 202, 202, 0.16)';
+              ctx.fillRect(x + 2, y + 2, brickW - 4, 3);
+              ctx.fillStyle = 'rgba(24, 24, 27, 0.25)';
+              ctx.fillRect(x + 2, y + brickH - 3, brickW - 4, 2);
+            }
+            row++;
+          }
+        }
+      }
+
+      function renderAllMaterialWallpapers() {
+        document.querySelectorAll('.material-card').forEach(renderMaterialWallpaper);
+      }
+
+      renderAllMaterialWallpapers();
+      window.addEventListener('resize', renderAllMaterialWallpapers);
+
+      /* =====================================================================
+         भाग 1: लाइव यार्ड एवं मशीनरी एनिमेशन इंजन (हल्का व उज्ज्वल डेलाइट दृश्य)
+         ===================================================================== */
+      const yardState = {
+        mode: 'all'
+      };
+
+      const MODE_LABELS = {
+        all: 'लाइव स्थिति: कबरई यार्ड में क्रशर, JCB लोडर, 14-चक्का व 18-चक्का डंपर और ईंटा ट्रक सक्रिय हैं',
+        dumper: 'फोकस मोड: 14-चक्का व 18-चक्का हाइड्रोलिक डंपर द्वारा गिट्टी, 0 mm डस्ट व मौरंग बालू अनलोडिंग',
+        jcb: 'फोकस मोड: JCB एक्सकैवेटर लोडर द्वारा कबरई गिट्टी व 0 mm डस्ट की खुदाई व ट्रक लोडिंग',
+        bricks: 'फोकस मोड: अव्वल पक्की लाल ईंटों से भरे ट्रक की सीधी थोक सप्लाई'
+      };
+
+      function createYardSimulation(canvas, options) {
+        if (!canvas) return null;
+        const ctx = canvas.getContext('2d');
+        const isHero = Boolean(options && options.isHero);
+
+        let width = 0;
+        let height = 0;
+        let dpr = 1;
+
+        const particles = [];
+
+        const vehicles = {
+          gittiDumper: {
+            x: 0.78,
+            dir: -1,
+            speed: 0.055,
+            tilt: 0,
+            state: 'drive',
+            timer: 0,
+            wheelAngle: 0,
+            cargoType: 'gitti'
+          },
+          sandDumper: {
+            x: 0.12,
+            dir: 1,
+            speed: 0.048,
+            tilt: 0,
+            state: 'drive',
+            timer: 0,
+            wheelAngle: 0,
+            cargoType: 'sand'
+          },
+          brickTruck: {
+            x: -0.15,
+            dir: 1,
+            speed: 0.068,
+            wheelAngle: 0
+          }
+        };
+
+        let crusherBeltOffset = 0;
+        let craneAngle = 0;
+        let jcbPhase = 0;
+
+        function resize() {
+          const rect = canvas.getBoundingClientRect();
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = Math.max(300, rect.width);
+          height = Math.max(220, rect.height);
+          canvas.width = Math.floor(width * dpr);
+          canvas.height = Math.floor(height * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        resize();
+        window.addEventListener('resize', resize);
+
+        function spawnParticle(x, y, vx, vy, radius, color, life) {
+          if (particles.length > 180) particles.shift();
+          particles.push({ x, y, vx, vy, radius, color, life, maxLife: life });
+        }
+
+        function drawSkyAndHills(horizonY) {
+          const skyGrad = ctx.createLinearGradient(0, 0, 0, horizonY);
+          skyGrad.addColorStop(0, '#bae6fd');
+          skyGrad.addColorStop(0.55, '#fef3c7');
+          skyGrad.addColorStop(1, '#fde68a');
+          ctx.fillStyle = skyGrad;
+          ctx.fillRect(0, 0, width, horizonY);
+
+          const sunX = width * 0.76;
+          const sunY = horizonY * 0.52;
+          const sunGlow = ctx.createRadialGradient(sunX, sunY, 8, sunX, sunY, Math.min(width, height) * 0.24);
+          sunGlow.addColorStop(0, 'rgba(255, 255, 255, 0.95)');
+          sunGlow.addColorStop(0.35, 'rgba(253, 224, 71, 0.45)');
+          sunGlow.addColorStop(1, 'rgba(253, 224, 71, 0)');
+          ctx.fillStyle = sunGlow;
+          ctx.beginPath();
+          ctx.arc(sunX, sunY, Math.min(width, height) * 0.24, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = '#94a3b8';
+          ctx.beginPath();
+          ctx.moveTo(0, horizonY);
+          ctx.lineTo(0, horizonY - 34);
+          ctx.lineTo(width * 0.14, horizonY - 58);
+          ctx.lineTo(width * 0.28, horizonY - 38);
+          ctx.lineTo(width * 0.45, horizonY - 64);
+          ctx.lineTo(width * 0.64, horizonY - 34);
+          ctx.lineTo(width * 0.82, horizonY - 52);
+          ctx.lineTo(width, horizonY - 30);
+          ctx.lineTo(width, horizonY);
+          ctx.closePath();
+          ctx.fill();
+        }
+
+        function drawTowerCrane(horizonY) {
+          const baseX = width * 0.88;
+          const baseY = horizonY;
+          const mastH = Math.min(125, height * 0.34);
+          const topY = baseY - mastH;
+
+          ctx.strokeStyle = '#f59e0b';
+          ctx.lineWidth = 3;
+          ctx.strokeRect(baseX - 5, topY, 10, mastH);
+
+          ctx.lineWidth = 1.3;
+          for (let y = topY + 12; y < baseY; y += 16) {
+            ctx.beginPath();
+            ctx.moveTo(baseX - 5, y - 12);
+            ctx.lineTo(baseX + 5, y);
+            ctx.moveTo(baseX + 5, y - 12);
+            ctx.lineTo(baseX - 5, y);
+            ctx.stroke();
+          }
+
+          const jibSwing = Math.cos(craneAngle) * 58;
+          const counterSwing = -Math.cos(craneAngle) * 24;
+          ctx.strokeStyle = '#fbbf24';
+          ctx.lineWidth = 3.2;
+          ctx.beginPath();
+          ctx.moveTo(baseX + counterSwing, topY + 4);
+          ctx.lineTo(baseX + jibSwing, topY + 4);
+          ctx.stroke();
+
+          const hookX = baseX + jibSwing * 0.78;
+          const hookY = topY + 26 + Math.sin(craneAngle * 2) * 5;
+          ctx.strokeStyle = '#e2e8f0';
+          ctx.lineWidth = 1.4;
+          ctx.beginPath();
+          ctx.moveTo(hookX, topY + 4);
+          ctx.lineTo(hookX, hookY);
+          ctx.stroke();
+
+          ctx.fillStyle = '#dc2626';
+          ctx.fillRect(hookX - 4, hookY, 8, 6);
+        }
+
+        function drawCrusherPlant(horizonY) {
+          const plantX = width * 0.10;
+          const plantY = horizonY;
+
+          ctx.fillStyle = '#334155';
+          ctx.fillRect(plantX, plantY - 58, 46, 58);
+          ctx.fillStyle = '#f59e0b';
+          ctx.fillRect(plantX - 4, plantY - 64, 54, 8);
+
+          ctx.fillStyle = '#475569';
+          ctx.beginPath();
+          ctx.moveTo(plantX + 6, plantY - 78);
+          ctx.lineTo(plantX + 40, plantY - 78);
+          ctx.lineTo(plantX + 34, plantY - 64);
+          ctx.lineTo(plantX + 12, plantY - 64);
+          ctx.closePath();
+          ctx.fill();
+
+          const beltStartX = plantX + 42;
+          const beltStartY = plantY - 42;
+          const beltEndX = plantX + 118;
+          const beltEndY = plantY - 66;
+
+          ctx.strokeStyle = '#94a3b8';
+          ctx.lineWidth = 5;
+          ctx.beginPath();
+          ctx.moveTo(beltStartX, beltStartY);
+          ctx.lineTo(beltEndX, beltEndY);
+          ctx.stroke();
+
+          ctx.fillStyle = '#cbd5e1';
+          for (let i = 0; i < 6; i++) {
+            const t = ((i / 6) + crusherBeltOffset) % 1;
+            const px = beltStartX + (beltEndX - beltStartX) * t;
+            const py = beltStartY + (beltEndY - beltStartY) * t - 4;
+            ctx.beginPath();
+            ctx.arc(px, py, 2.6, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          drawStockpile(beltEndX + 4, plantY + 6, 56, 36, '#64748b', '#94a3b8');
+
+          if (Math.random() < 0.45) {
+            spawnParticle(
+              beltEndX + (Math.random() - 0.5) * 6,
+              beltEndY + 3,
+              (Math.random() - 0.5) * 14,
+              35 + Math.random() * 25,
+              2.2,
+              '#64748b',
+              0.65
+            );
+          }
+        }
+
+        function drawStockpile(cx, baseY, halfW, peakH, darkCol, lightCol) {
+          const grad = ctx.createLinearGradient(cx - halfW, baseY - peakH, cx + halfW, baseY);
+          grad.addColorStop(0, lightCol);
+          grad.addColorStop(0.55, darkCol);
+          grad.addColorStop(1, '#1e293b');
+
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.moveTo(cx - halfW, baseY);
+          ctx.quadraticCurveTo(cx - halfW * 0.35, baseY - peakH * 0.92, cx, baseY - peakH);
+          ctx.quadraticCurveTo(cx + halfW * 0.38, baseY - peakH * 0.88, cx + halfW, baseY);
+          ctx.closePath();
+          ctx.fill();
+        }
+
+        function drawBrickStacks(groundY) {
+          const startX = width * 0.44;
+          const baseY = groundY - 4;
+
+          for (let stack = 0; stack < 3; stack++) {
+            const sx = startX + stack * 34;
+            const rows = 5 - (stack % 2);
+            for (let r = 0; r < rows; r++) {
+              for (let c = 0; c < 3; c++) {
+                ctx.fillStyle = (r + c) % 2 === 0 ? '#dc2626' : '#b91c1c';
+                ctx.fillRect(sx + c * 10, baseY - (r + 1) * 6, 9, 5);
+              }
+            }
+          }
+        }
+
+        function drawJCBLoader(groundY) {
+          const jcbX = width * 0.30;
+          const jcbY = groundY;
+          const isFocused = yardState.mode === 'jcb';
+
+          ctx.save();
+          ctx.translate(jcbX, jcbY);
+
+          if (isFocused) {
+            ctx.strokeStyle = 'rgba(251, 191, 36, 0.75)';
+            ctx.lineWidth = 2;
+            ctx.strokeRect(-65, -75, 130, 82);
+          }
+
+          ctx.fillStyle = '#f59e0b';
+          ctx.fillRect(-26, -34, 46, 20);
+
+          ctx.fillStyle = '#1e293b';
+          ctx.fillRect(-14, -52, 24, 18);
+          ctx.fillStyle = '#bae6fd';
+          ctx.fillRect(-10, -49, 16, 12);
+
+          ctx.fillStyle = '#fbbf24';
+          ctx.fillRect(-17, -55, 30, 4);
+
+          drawWheel(-16, -11, 11, jcbPhase * 0.5);
+          drawWheel(12, -13, 13, jcbPhase * 0.5);
+
+          const boomAngle = -0.35 + Math.sin(jcbPhase) * 0.38;
+          const bucketAngle = 0.45 - Math.sin(jcbPhase) * 0.55;
+
+          ctx.save();
+          ctx.translate(18, -28);
+          ctx.rotate(boomAngle);
+          ctx.fillStyle = '#d97706';
+          ctx.fillRect(0, -4, 34, 7);
+
+          ctx.translate(34, 0);
+          ctx.rotate(bucketAngle);
+          ctx.fillStyle = '#334155';
+          ctx.beginPath();
+          ctx.moveTo(0, -6);
+          ctx.lineTo(16, -2);
+          ctx.lineTo(14, 10);
+          ctx.lineTo(-2, 8);
+          ctx.closePath();
+          ctx.fill();
+
+          if (Math.sin(jcbPhase) < 0.1) {
+            ctx.fillStyle = '#94a3b8';
+            ctx.beginPath();
+            ctx.arc(7, -2, 6, Math.PI, 0);
+            ctx.fill();
+          }
+          ctx.restore();
+
+          const hoeSwing = Math.cos(jcbPhase) * 0.25;
+          ctx.save();
+          ctx.translate(-26, -24);
+          ctx.rotate(-0.6 + hoeSwing);
+          ctx.fillStyle = '#b45309';
+          ctx.fillRect(-24, -3, 24, 5);
+          ctx.restore();
+
+          ctx.restore();
+        }
+
+        function drawWheel(x, y, r, angle) {
+          ctx.save();
+          ctx.translate(x, y);
+          ctx.rotate(angle);
+          ctx.fillStyle = '#0f172a';
+          ctx.beginPath();
+          ctx.arc(0, 0, r, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.strokeStyle = '#64748b';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          ctx.fillStyle = '#f59e0b';
+          ctx.beginPath();
+          ctx.arc(0, 0, r * 0.42, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.strokeStyle = '#0f172a';
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.moveTo(-r * 0.7, 0);
+          ctx.lineTo(r * 0.7, 0);
+          ctx.moveTo(0, -r * 0.7);
+          ctx.lineTo(0, r * 0.7);
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        function drawTipperDumper(v, roadY) {
+          const px = v.x * width;
+          const py = roadY;
+          const isFocused = yardState.mode === 'dumper';
+
+          ctx.save();
+          ctx.translate(px, py);
+          if (v.dir === 1) {
+            ctx.scale(-1, 1);
+          }
+
+          if (isFocused) {
+            ctx.strokeStyle = 'rgba(251, 191, 36, 0.8)';
+            ctx.lineWidth = 2;
+            ctx.strokeRect(-72, -74, 144, 80);
+          }
+
+          ctx.fillStyle = '#1e293b';
+          ctx.fillRect(-58, -18, 114, 7);
+
+          ctx.fillStyle = v.cargoType === 'gitti' ? '#f59e0b' : '#ea580c';
+          ctx.beginPath();
+          ctx.moveTo(-58, -18);
+          ctx.lineTo(-58, -42);
+          ctx.lineTo(-46, -54);
+          ctx.lineTo(-26, -54);
+          ctx.lineTo(-26, -18);
+          ctx.closePath();
+          ctx.fill();
+
+          ctx.fillStyle = '#e0f2fe';
+          ctx.beginPath();
+          ctx.moveTo(-55, -39);
+          ctx.lineTo(-46, -50);
+          ctx.lineTo(-34, -50);
+          ctx.lineTo(-34, -39);
+          ctx.closePath();
+          ctx.fill();
+
+          ctx.fillStyle = 'rgba(254, 249, 195, 0.32)';
+          ctx.beginPath();
+          ctx.moveTo(-58, -24);
+          ctx.lineTo(-98, -34);
+          ctx.lineTo(-98, -12);
+          ctx.closePath();
+          ctx.fill();
+
+          if (v.tilt > 0.02) {
+            ctx.strokeStyle = '#e2e8f0';
+            ctx.lineWidth = 3.5;
+            ctx.beginPath();
+            ctx.moveTo(-16, -18);
+            ctx.lineTo(-16 + v.tilt * 10, -18 - v.tilt * 34);
+            ctx.stroke();
+          }
+
+          ctx.save();
+          ctx.translate(48, -19);
+          ctx.rotate(v.tilt * 0.58);
+
+          const loadFill = Math.max(0.15, 1 - v.tilt * 0.85);
+          ctx.fillStyle = v.cargoType === 'gitti' ? '#94a3b8' : '#f59e0b';
+          ctx.beginPath();
+          ctx.moveTo(-68, -24);
+          ctx.quadraticCurveTo(-34, -24 - 16 * loadFill, 0, -24);
+          ctx.closePath();
+          ctx.fill();
+
+          ctx.fillStyle = v.cargoType === 'gitti' ? '#fbbf24' : '#0284c7';
+          ctx.fillRect(-70, -25, 70, 25);
+          ctx.strokeStyle = '#0f172a';
+          ctx.lineWidth = 1.5;
+          ctx.strokeRect(-70, -25, 70, 25);
+
+          ctx.fillStyle = '#dc2626';
+          ctx.fillRect(-66, -16, 62, 5);
+          ctx.restore();
+
+          drawWheel(-42, -9, 9, v.wheelAngle);
+          drawWheel(16, -9, 9, v.wheelAngle);
+          drawWheel(38, -9, 9, v.wheelAngle);
+
+          if (v.state === 'unloading' && v.tilt > 0.45) {
+            const dropWorldX = px + (v.dir === 1 ? -52 : 52);
+            const dropColor = v.cargoType === 'gitti' ? '#64748b' : '#f59e0b';
+            for (let k = 0; k < 2; k++) {
+              spawnParticle(
+                dropWorldX + (Math.random() - 0.5) * 10,
+                py - 18,
+                (Math.random() - 0.5) * 18,
+                28 + Math.random() * 25,
+                2.5,
+                dropColor,
+                0.55
+              );
+            }
+          }
+
+          if (Math.random() < 0.22) {
+            const smokeX = px + (v.dir === 1 ? 26 : -26);
+            spawnParticle(
+              smokeX,
+              py - 56,
+              (v.dir === 1 ? -14 : 14),
+              -16 - Math.random() * 10,
+              3.5,
+              'rgba(100, 116, 139, 0.28)',
+              0.8
+            );
+          }
+
+          ctx.restore();
+        }
+
+        function drawBrickTransportTruck(v, roadY) {
+          const px = v.x * width;
+          const py = roadY + 12;
+          const isFocused = yardState.mode === 'bricks';
+
+          ctx.save();
+          ctx.translate(px, py);
+
+          if (isFocused) {
+            ctx.strokeStyle = 'rgba(251, 191, 36, 0.85)';
+            ctx.lineWidth = 2;
+            ctx.strokeRect(-64, -64, 128, 70);
+          }
+
+          ctx.fillStyle = '#0f172a';
+          ctx.fillRect(-56, -16, 112, 6);
+
+          ctx.fillStyle = '#dc2626';
+          ctx.beginPath();
+          ctx.moveTo(24, -16);
+          ctx.lineTo(24, -48);
+          ctx.lineTo(44, -48);
+          ctx.lineTo(56, -34);
+          ctx.lineTo(56, -16);
+          ctx.closePath();
+          ctx.fill();
+
+          ctx.fillStyle = '#e0f2fe';
+          ctx.fillRect(32, -43, 14, 12);
+
+          ctx.fillStyle = '#991b1b';
+          ctx.fillRect(-56, -22, 78, 6);
+          for (let r = 0; r < 4; r++) {
+            for (let c = 0; c < 7; c++) {
+              ctx.fillStyle = (r + c) % 2 === 0 ? '#ef4444' : '#b91c1c';
+              ctx.fillRect(-53 + c * 10.5, -28 - r * 5.5, 9.5, 4.8);
+            }
+          }
+
+          drawWheel(-38, -8, 8.5, v.wheelAngle);
+          drawWheel(-18, -8, 8.5, v.wheelAngle);
+          drawWheel(38, -8, 8.5, v.wheelAngle);
+
+          ctx.restore();
+        }
+
+        function update(dt) {
+          const step = dt;
+
+          crusherBeltOffset = (crusherBeltOffset + step * 0.55) % 1;
+          craneAngle += step * 0.45;
+          jcbPhase += step * 2.1;
+
+          const gd = vehicles.gittiDumper;
+          if (gd.state === 'drive') {
+            gd.x += gd.dir * gd.speed * step;
+            gd.wheelAngle += gd.dir * step * 6.5;
+            if (gd.x <= 0.62) {
+              gd.state = 'unloading';
+              gd.timer = 0;
+            }
+          } else if (gd.state === 'unloading') {
+            gd.timer += step;
+            if (gd.timer < 1.2) {
+              gd.tilt = Math.min(1, gd.timer / 1.2);
+            } else if (gd.timer < 2.8) {
+              gd.tilt = 1;
+            } else if (gd.timer < 3.8) {
+              gd.tilt = Math.max(0, 1 - (gd.timer - 2.8));
+            } else {
+              gd.tilt = 0;
+              gd.state = 'return';
+            }
+          } else {
+            gd.x += gd.dir * gd.speed * 1.15 * step;
+            gd.wheelAngle += gd.dir * step * 7.5;
+            if (gd.x < -0.18) {
+              gd.x = 1.15;
+              gd.state = 'drive';
+            }
+          }
+
+          const sd = vehicles.sandDumper;
+          if (sd.state === 'drive') {
+            sd.x += sd.dir * sd.speed * step;
+            sd.wheelAngle += sd.dir * step * 6.0;
+            if (sd.x >= 0.50 && sd.x <= 0.53) {
+              sd.state = 'unloading';
+              sd.timer = 0;
+            }
+          } else if (sd.state === 'unloading') {
+            sd.timer += step;
+            if (sd.timer < 1.1) {
+              sd.tilt = Math.min(1, sd.timer / 1.1);
+            } else if (sd.timer < 2.5) {
+              sd.tilt = 1;
+            } else if (sd.timer < 3.5) {
+              sd.tilt = Math.max(0, 1 - (sd.timer - 2.5));
+            } else {
+              sd.tilt = 0;
+              sd.state = 'return';
+            }
+          } else {
+            sd.x += sd.dir * sd.speed * 1.15 * step;
+            sd.wheelAngle += sd.dir * step * 7.2;
+            if (sd.x > 1.18) {
+              sd.x = -0.16;
+              sd.state = 'drive';
+            }
+          }
+
+          const bt = vehicles.brickTruck;
+          bt.x += bt.dir * bt.speed * step;
+          bt.wheelAngle += step * 8.0;
+          if (bt.x > 1.16) {
+            bt.x = -0.16;
+          }
+
+          for (let i = particles.length - 1; i >= 0; i--) {
+            const p = particles[i];
+            p.x += p.vx * step;
+            p.y += p.vy * step;
+            p.life -= step;
+            if (p.life <= 0) {
+              particles.splice(i, 1);
+            }
+          }
+        }
+
+        function render() {
+          ctx.clearRect(0, 0, width, height);
+
+          const horizonY = height * 0.52;
+          const yardGroundY = height * 0.72;
+          const highwayY = height * 0.86;
+
+          drawSkyAndHills(horizonY);
+
+          const groundGrad = ctx.createLinearGradient(0, horizonY, 0, highwayY);
+          groundGrad.addColorStop(0, '#e7dec8');
+          groundGrad.addColorStop(1, '#d6cbb3');
+          ctx.fillStyle = groundGrad;
+          ctx.fillRect(0, horizonY, width, highwayY - horizonY);
+
+          drawTowerCrane(horizonY);
+          drawCrusherPlant(horizonY);
+
+          drawStockpile(width * 0.64, yardGroundY + 4, 64, 42, '#64748b', '#94a3b8');
+          drawStockpile(width * 0.53, yardGroundY + 6, 54, 34, '#d97706', '#fbbf24');
+          drawBrickStacks(yardGroundY);
+
+          drawJCBLoader(yardGroundY);
+
+          ctx.fillStyle = '#334155';
+          ctx.fillRect(0, highwayY - 12, width, height - (highwayY - 12));
+
+          ctx.fillStyle = '#f59e0b';
+          ctx.fillRect(0, highwayY - 12, width, 3);
+
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.75)';
+          ctx.lineWidth = 2.5;
+          ctx.setLineDash([22, 18]);
+          ctx.beginPath();
+          ctx.moveTo(0, highwayY + 8);
+          ctx.lineTo(width, highwayY + 8);
+          ctx.stroke();
+          ctx.setLineDash([]);
+
+          drawTipperDumper(vehicles.sandDumper, yardGroundY + 12);
+          drawTipperDumper(vehicles.gittiDumper, highwayY - 2);
+          drawBrickTransportTruck(vehicles.brickTruck, highwayY);
+
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            const alpha = Math.max(0, p.life / p.maxLife);
+            ctx.save();
+            ctx.globalAlpha = alpha;
+            ctx.fillStyle = p.color;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          }
+
+          if (!isHero && width >= 480) {
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.92)';
+            ctx.fillRect(14, 14, 246, 30);
+            ctx.strokeStyle = '#d97706';
+            ctx.lineWidth = 1.5;
+            ctx.strokeRect(14, 14, 246, 30);
+            ctx.fillStyle = '#92400e';
+            ctx.font = 'bold 12px "Noto Sans Devanagari", sans-serif';
+            ctx.fillText('श्री जय बालाजी यार्ड • कबरई (महोबा)', 24, 33);
+          }
+        }
+
+        return { update, render };
+      }
+
+      const heroSim = createYardSimulation(document.getElementById('hero-live-canvas'), { isHero: true });
+      const yardSim = createYardSimulation(document.getElementById('live-yard-canvas'), { isHero: false });
+
+      let lastTime = performance.now();
+      function animateScenes(now) {
+        const dt = Math.min(0.05, (now - lastTime) / 1000);
+        lastTime = now;
+
+        if (heroSim) {
+          heroSim.update(dt);
+          heroSim.render();
+        }
+        if (yardSim) {
+          yardSim.update(dt);
+          yardSim.render();
+        }
+        requestAnimationFrame(animateScenes);
+      }
+      requestAnimationFrame(animateScenes);
+
+      const yardModeBtns = document.querySelectorAll('.yard-mode-btn');
+      const yardStatusText = document.getElementById('yard-status-text');
+
+      yardModeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const mode = btn.getAttribute('data-yard-mode') || 'all';
+          yardState.mode = mode;
+
+          yardModeBtns.forEach(function (b) {
+            b.classList.remove('active');
+          });
+          btn.classList.add('active');
+
+          if (yardStatusText && MODE_LABELS[mode]) {
+            yardStatusText.textContent = MODE_LABELS[mode];
+          }
+        });
+      });
+
+      /* =====================================================================
+         भाग 2: सामग्री फ़िल्टर, वाहन लोड कैलकुलेटर और व्हाट्सऐप कोटेशन फ़ॉर्म
+         ===================================================================== */
+      const VEHICLE_CAPACITY = {
+        'ट्रैक्टर ट्रॉली': { cft: 100, tons: 4.5, bricks: 2500 },
+        '6-चक्का ट्रक': { cft: 300, tons: 13.5, bricks: 7500 },
+        '10-चक्का डंपर': { cft: 600, tons: 27, bricks: 15000 },
+        '12-चक्का डंपर': { cft: 800, tons: 36, bricks: 20000 },
+        '14-चक्का (14 Chakka)': { cft: 950, tons: 42.75, bricks: 24000 },
+        '18-चक्का (18 Chakka)': { cft: 1200, tons: 54, bricks: 30000 }
+      };
+
+      const filterTabs = document.querySelectorAll('.filter-tab');
+      const materialCards = document.querySelectorAll('.material-card');
+      const selectMatButtons = document.querySelectorAll('.select-mat-btn');
+      const selectionStatus = document.getElementById('selection-status');
+
+      const calcMaterial = document.getElementById('calc-material');
+      const calcVehicle = document.getElementById('calc-vehicle');
+      const calcTrips = document.getElementById('calc-trips');
+      const calcTripsRange = document.getElementById('calc-trips-range');
+      const tripsMinus = document.getElementById('trips-minus');
+      const tripsPlus = document.getElementById('trips-plus');
+      const calcBadgeText = document.getElementById('calc-badge-text');
+      const calcResultMain = document.getElementById('calc-result-main');
+      const calcResultSub = document.getElementById('calc-result-sub');
+      const applyCalcToFormBtn = document.getElementById('apply-calc-to-form-btn');
+
+      const custName = document.getElementById('cust-name');
+      const custPhone = document.getElementById('cust-phone');
+      const custLocation = document.getElementById('cust-location');
+      const custMaterial = document.getElementById('cust-material');
+      const custQuantity = document.getElementById('cust-quantity');
+      const custMessage = document.getElementById('cust-message');
+      const waPreviewText = document.getElementById('wa-preview-text');
+      const directWaSendLink = document.getElementById('direct-wa-send-link');
+      const sendQuotationWaBtn = document.getElementById('send-quotation-wa-btn');
+      const formErrorMsg = document.getElementById('form-error-msg');
+
+      filterTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const selectedFilter = tab.getAttribute('data-filter');
+          filterTabs.forEach(function (t) {
+            t.classList.remove('active');
+          });
+          tab.classList.add('active');
+
+          materialCards.forEach(function (card) {
+            const category = card.getAttribute('data-category');
+            card.style.display = (selectedFilter === 'all' || category === selectedFilter) ? 'flex' : 'none';
+          });
+        });
+      });
+
+      selectMatButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const matVal = btn.getAttribute('data-material');
+          const matLabel = btn.getAttribute('data-label');
+
+          if (calcMaterial && matVal) calcMaterial.value = matVal;
+          if (custMaterial && matVal) custMaterial.value = matVal;
+
+          updateCalculator();
+          updateQuotationPreview();
+
+          if (selectionStatus) {
+            selectionStatus.textContent = 'चयनित सामग्री: "' + matLabel + '" — लोड कैलकुलेटर और कोटेशन फ़ॉर्म में सेट कर दी गई है।';
+            selectionStatus.classList.add('show');
+          }
+
+          const calcEl = document.getElementById('calculator');
+          if (calcEl) calcEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      function clampTrips(val) {
+        let n = parseInt(val, 10);
+        if (isNaN(n) || n < 1) n = 1;
+        if (n > 50) n = 50;
+        return n;
+      }
+
+      function getEstimateSummary() {
+        const material = calcMaterial.value;
+        const vehicle = calcVehicle.value;
+        const trips = clampTrips(calcTrips.value);
+        const cap = VEHICLE_CAPACITY[vehicle] || VEHICLE_CAPACITY['14-चक्का (14 Chakka)'];
+
+        if (material === 'ईंटा (ब्रिक्स)') {
+          const totalBricks = cap.bricks * trips;
+          const formattedBricks = totalBricks.toLocaleString('hi-IN');
+          return {
+            material: material,
+            vehicle: vehicle,
+            trips: trips,
+            mainText: 'लगभग ' + formattedBricks + ' ईंटें',
+            subText: 'वाहन: ' + vehicle + ' × ' + trips + ' गाड़ी (अनुमानित थोक लोड)',
+            shortQty: trips + ' गाड़ी ' + vehicle + ' (लगभग ' + formattedBricks + ' ईंटें)'
+          };
+        } else {
+          const totalCft = cap.cft * trips;
+          const totalTons = (cap.tons * trips).toFixed(1);
+          const formattedCft = totalCft.toLocaleString('hi-IN');
+          return {
+            material: material,
+            vehicle: vehicle,
+            trips: trips,
+            mainText: 'लगभग ' + formattedCft + ' घन फुट (CFT)',
+            subText: 'वाहन: ' + vehicle + ' × ' + trips + ' गाड़ी • अनुमानित भार: ~' + totalTons + ' टन',
+            shortQty: trips + ' गाड़ी ' + vehicle + ' (लगभग ' + formattedCft + ' घन फुट)'
+          };
+        }
+      }
+
+      function updateCalculator() {
+        const trips = clampTrips(calcTrips.value);
+        calcTrips.value = trips;
+        if (calcTripsRange) {
+          calcTripsRange.value = Math.min(25, trips);
+        }
+
+        const est = getEstimateSummary();
+        calcBadgeText.textContent = est.vehicle + ' × ' + est.trips;
+        calcResultMain.textContent = est.mainText;
+        calcResultSub.textContent = 'सामग्री: ' + est.material + ' • ' + est.subText;
+      }
+
+      calcMaterial.addEventListener('change', updateCalculator);
+      calcVehicle.addEventListener('change', updateCalculator);
+      calcTrips.addEventListener('input', updateCalculator);
+
+      if (calcTripsRange) {
+        calcTripsRange.addEventListener('input', function () {
+          calcTrips.value = calcTripsRange.value;
+          updateCalculator();
+        });
+      }
+
+      if (tripsMinus) {
+        tripsMinus.addEventListener('click', function () {
+          calcTrips.value = Math.max(1, clampTrips(calcTrips.value) - 1);
+          updateCalculator();
+        });
+      }
+
+      if (tripsPlus) {
+        tripsPlus.addEventListener('click', function () {
+          calcTrips.value = Math.min(50, clampTrips(calcTrips.value) + 1);
+          updateCalculator();
+        });
+      }
+
+      applyCalcToFormBtn.addEventListener('click', function () {
+        const est = getEstimateSummary();
+        custMaterial.value = est.material;
+        custQuantity.value = est.shortQty;
+        updateQuotationPreview();
+
+        if (selectionStatus) {
+          selectionStatus.textContent = 'कैलकुलेटर का अनुमान "' + est.shortQty + '" कोटेशन फ़ॉर्म में भर दिया गया है।';
+          selectionStatus.classList.add('show');
+        }
+      });
+
+      function buildQuotationMessage() {
+        const name = (custName.value || '').trim() || 'ग्राहक';
+        const phone = (custPhone.value || '').trim() || 'उपलब्ध नहीं';
+        const location = (custLocation.value || '').trim() || 'कबरई / महोबा क्षेत्र';
+        const material = custMaterial.value;
+        const quantity = (custQuantity.value || '').trim() || 'आवश्यकतानुसार';
+        const message = (custMessage.value || '').trim() || 'कृपया आज का थोक भाव व डिलीवरी समय बताएं।';
+
+        return (
+          'नमस्ते आशुतोष कुमार \'बऊआ भैया\' एवं गणपत साहू जी,\n' +
+          'श्री जय बालाजी सप्लायर्स (कबरई, महोबा) के लिए थोक कोटेशन अनुरोध:\n' +
+          '• नाम: ' + name + '\n' +
+          '• मोबाइल: ' + phone + '\n' +
+          '• साइट / डिलीवरी स्थान: ' + location + '\n' +
+          '• सामग्री: ' + material + '\n' +
+          '• मात्रा / गाड़ियां: ' + quantity + '\n' +
+          '• संदेश: ' + message
+        );
+      }
+
+      function updateQuotationPreview() {
+        const fullMsg = buildQuotationMessage();
+        waPreviewText.textContent = fullMsg;
+        if (directWaSendLink) {
+          directWaSendLink.href = 'https://wa.me/919793916479?text=' + encodeURIComponent(fullMsg);
+        }
+      }
+
+      [custName, custPhone, custLocation, custMaterial, custQuantity, custMessage].forEach(function (el) {
+        el.addEventListener('input', function () {
+          formErrorMsg.classList.remove('show');
+          updateQuotationPreview();
+        });
+        el.addEventListener('change', function () {
+          formErrorMsg.classList.remove('show');
+          updateQuotationPreview();
+        });
+      });
+
+      sendQuotationWaBtn.addEventListener('click', function () {
+        const nameVal = (custName.value || '').trim();
+        const phoneVal = (custPhone.value || '').trim();
+
+        if (!nameVal || !phoneVal) {
+          formErrorMsg.style.background = '#fef3c7';
+          formErrorMsg.style.borderColor = '#f59e0b';
+          formErrorMsg.style.color = '#78350f';
+          formErrorMsg.textContent = 'कृपया कोटेशन विवरण सत्यापित करने से पहले अपना नाम और मोबाइल नंबर दर्ज करें।';
+          formErrorMsg.classList.add('show');
+          if (!nameVal) custName.focus();
+          else custPhone.focus();
+          return;
+        }
+
+        updateQuotationPreview();
+        formErrorMsg.style.background = '#ecfdf5';
+        formErrorMsg.style.borderColor = '#10b981';
+        formErrorMsg.style.color = '#065f46';
+        formErrorMsg.textContent = 'आपका कोटेशन पूर्वावलोकन तैयार है। ऊपर दिए गए हरे व्हाट्सऐप आइकन से सीधे संदेश भेजें।';
+        formErrorMsg.classList.add('show');
+      });
+
+      updateCalculator();
+      updateQuotationPreview();
+    })();
+  </script>
+</body>
+</html>
